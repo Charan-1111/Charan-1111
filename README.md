@@ -16,15 +16,17 @@ I learn best by building: implementing a feature, understanding the tradeoffs, a
 - **Go-based AI services** connecting LLMs with documents and external tools
 - Improving API reliability through timeouts, retries, validation, and error handling
 - Strengthening my knowledge of backend architecture and distributed systems
+## 🧩 Featured Projects
 
-## 🧠 AI Projects
-
-I'm building these projects in my [AI Projects repository](https://github.com/Charan-1111/Ai-Projects):
-
-- **LLM Playground** — A Go API for interacting with Gemini and exploring model configuration, token usage, latency, and request handling.
-- **Semantic Search** — Document chunking, embeddings, and vector similarity search using PostgreSQL and pgvector.
-- **Ask My Documents** — A RAG application that retrieves relevant document chunks and uses them to generate grounded answers.
-- **Tool Calling** — Connecting LLM requests to service-owned tools, with LLM Playground as the central entry point.
+| Project | Description |
+| --- | --- |
+| [AI Projects](https://github.com/Charan-1111/Ai-Projects) | A collection of Go-based LLM, RAG, semantic search, and tool-calling experiments |
+| [LLM Playground](https://github.com/Charan-1111/Ai-Projects/tree/main/LLM-Playground) | A Go API for Gemini model configuration, chat, streaming, latency, and token usage |
+| [Semantic Search](https://github.com/Charan-1111/Ai-Projects/tree/main/Semantic-Search) | Document chunking, embeddings, and PostgreSQL/pgvector similarity search |
+| [Ask My Documents](https://github.com/Charan-1111/Ai-Projects/tree/main/Ask-My-Documents) | Retrieval-augmented answers grounded in local documents |
+| [Tool Calling](https://github.com/Charan-1111/Ai-Projects/tree/main/Tool-Calling) | Structured tool registration and model-to-service orchestration |
+| [TripBuddy](https://github.com/Charan-1111/TripBuddy---Multi-Agent-Trip-planning-system) | AI-powered multi-agent trip planning with live travel and destination research |
+| [DSA Practice](https://github.com/Charan-1111/DSA-Practice-Patternwise-Problems) | Pattern-wise data structures and algorithms practice |
 
 ## 🌱 Currently Learning
 
@@ -55,11 +57,11 @@ I enjoy tracing a slow request through a system, finding the bottleneck, and mak
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/leelagurucharan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leelagurucharan/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@charanavvaru11)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/21573727/charan-avvaru)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:charanavvaru11@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/leelagurucharan)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/leelagurucharan/)
 
 ## 💻 Tech Stack
 
@@ -105,11 +107,11 @@ I enjoy tracing a slow request through a system, finding the bottleneck, and mak
 
 ## 📊 GitHub Stats
 
-![Charan's GitHub stats](https://github-readme-stats.shion.dev/api?username=Charan-1111&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+![Charan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Charan-1111&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=Charan-1111&theme=dark&hide_border=true)
 
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Charan-1111&theme=dark&hide_border=true&layout=compact)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Charan-1111&theme=dark&hide_border=true&layout=compact)
 
 ---
 
