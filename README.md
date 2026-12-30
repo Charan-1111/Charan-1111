@@ -25,7 +25,7 @@ I learn best by building: implementing a feature, understanding the tradeoffs, a
 | [Semantic Search](https://github.com/Charan-1111/Ai-Projects/tree/main/Semantic-Search) | Document chunking, embeddings, and PostgreSQL/pgvector similarity search |
 | [Ask My Documents](https://github.com/Charan-1111/Ai-Projects/tree/main/Ask-My-Documents) | Retrieval-augmented answers grounded in local documents |
 | [Tool Calling](https://github.com/Charan-1111/Ai-Projects/tree/main/Tool-Calling) | Structured tool registration and model-to-service orchestration |
-| [TripBuddy](https://github.com/Charan-1111/TripBuddy---Multi-Agent-Trip-planning-system) | AI-powered multi-agent trip planning with live travel and destination research |
+| [Vihaarii](https://github.com/Charan-1111/Vihaarii---Multi-Agent-Trip-planning-system) | AI-powered multi-agent trip planning with live travel and destination research |
 | [DSA Practice](https://github.com/Charan-1111/DSA-Practice-Patternwise-Problems) | Pattern-wise data structures and algorithms practice |
 
 ## 🌱 Currently Learning
